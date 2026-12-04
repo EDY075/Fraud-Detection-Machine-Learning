@@ -1,0 +1,219 @@
+{
+  "dataset": {
+    "name": "Credit Card Fraud Detection",
+    "source": "Kaggle mlg-ulb/creditcardfraud (OpenML data_id=1597)",
+    "license": "DbCL-1.0 (Open Data Commons Database Contents License)",
+    "rows_raw": 284807,
+    "frauds_raw": 492,
+    "rows_after_dedup": 283726,
+    "frauds_after_dedup": 473,
+    "test_size": 56746,
+    "test_frauds": 95,
+    "random_state": 42
+  },
+  "model": "LogisticRegression(class_weight='balanced', C=1.0, max_iter=1000)",
+  "features": [
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "V10",
+    "V11",
+    "V12",
+    "V13",
+    "V14",
+    "V15",
+    "V16",
+    "V17",
+    "V18",
+    "V19",
+    "V20",
+    "V21",
+    "V22",
+    "V23",
+    "V24",
+    "V25",
+    "V26",
+    "V27",
+    "V28",
+    "log1p(Amount) padronizado"
+  ],
+  "naive_baseline_majority": {
+    "accuracy": 0.9983258731892997,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "note": "prevê sempre a classe majoritária (legítima): não detecta nenhuma fraude"
+  },
+  "logreg_no_class_weight_threshold_0.5": {
+    "threshold": 0.5,
+    "precision": 0.8636363636363636,
+    "recall": 0.6,
+    "f1": 0.7080745341614907,
+    "tp": 57,
+    "fp": 9,
+    "tn": 56642,
+    "fn": 38,
+    "pr_auc": 0.7012190125000517,
+    "roc_auc": 0.9559671450961519
+  },
+  "threshold_0.5": {
+    "threshold": 0.5,
+    "precision": 0.05493050959629384,
+    "recall": 0.8736842105263158,
+    "f1": 0.10336239103362391,
+    "tp": 83,
+    "fp": 1428,
+    "tn": 55223,
+    "fn": 12
+  },
+  "pr_auc": 0.6803570145012056,
+  "roc_auc": 0.961621154083776,
+  "thresholds": [
+    {
+      "threshold": 0.1,
+      "precision": 0.008551936196790622,
+      "recall": 0.9368421052631579,
+      "f1": 0.01694915254237288,
+      "tp": 89,
+      "fp": 10318,
+      "tn": 46333,
+      "fn": 6
+    },
+    {
+      "threshold": 0.2,
+      "precision": 0.015935508061492312,
+      "recall": 0.8947368421052632,
+      "f1": 0.03131331736968134,
+      "tp": 85,
+      "fp": 5249,
+      "tn": 51402,
+      "fn": 10
+    },
+    {
+      "threshold": 0.3,
+      "precision": 0.025436714679742567,
+      "recall": 0.8736842105263158,
+      "f1": 0.049434187016081,
+      "tp": 83,
+      "fp": 3180,
+      "tn": 53471,
+      "fn": 12
+    },
+    {
+      "threshold": 0.4,
+      "precision": 0.038748832866479926,
+      "recall": 0.8736842105263158,
+      "f1": 0.07420652659812249,
+      "tp": 83,
+      "fp": 2059,
+      "tn": 54592,
+      "fn": 12
+    },
+    {
+      "threshold": 0.5,
+      "precision": 0.05493050959629384,
+      "recall": 0.8736842105263158,
+      "f1": 0.10336239103362391,
+      "tp": 83,
+      "fp": 1428,
+      "tn": 55223,
+      "fn": 12
+    },
+    {
+      "threshold": 0.6,
+      "precision": 0.07757009345794393,
+      "recall": 0.8736842105263158,
+      "f1": 0.1424892703862661,
+      "tp": 83,
+      "fp": 987,
+      "tn": 55664,
+      "fn": 12
+    },
+    {
+      "threshold": 0.7,
+      "precision": 0.1105121293800539,
+      "recall": 0.8631578947368421,
+      "f1": 0.1959378733572282,
+      "tp": 82,
+      "fp": 660,
+      "tn": 55991,
+      "fn": 13
+    },
+    {
+      "threshold": 0.8,
+      "precision": 0.16561844863731656,
+      "recall": 0.8315789473684211,
+      "f1": 0.2762237762237762,
+      "tp": 79,
+      "fp": 398,
+      "tn": 56253,
+      "fn": 16
+    },
+    {
+      "threshold": 0.9,
+      "precision": 0.28888888888888886,
+      "recall": 0.8210526315789474,
+      "f1": 0.4273972602739726,
+      "tp": 78,
+      "fp": 192,
+      "tn": 56459,
+      "fn": 17
+    },
+    {
+      "threshold": 0.95,
+      "precision": 0.43258426966292135,
+      "recall": 0.8105263157894737,
+      "f1": 0.5641025641025641,
+      "tp": 77,
+      "fp": 101,
+      "tn": 56550,
+      "fn": 18
+    },
+    {
+      "threshold": 0.98,
+      "precision": 0.6097560975609756,
+      "recall": 0.7894736842105263,
+      "f1": 0.6880733944954128,
+      "tp": 75,
+      "fp": 48,
+      "tn": 56603,
+      "fn": 20
+    },
+    {
+      "threshold": 0.99,
+      "precision": 0.6880733944954128,
+      "recall": 0.7894736842105263,
+      "f1": 0.7352941176470589,
+      "tp": 75,
+      "fp": 34,
+      "tn": 56617,
+      "fn": 20
+    }
+  ],
+  "best_f1_threshold": {
+    "threshold": 0.99,
+    "precision": 0.6880733944954128,
+    "recall": 0.7894736842105263,
+    "f1": 0.7352941176470589,
+    "tp": 75,
+    "fp": 34,
+    "tn": 56617,
+    "fn": 20
+  },
+  "best_precision_with_recall_ge_0.80": {
+    "threshold": 0.95,
+    "precision": 0.43258426966292135,
+    "recall": 0.8105263157894737,
+    "f1": 0.5641025641025641,
+    "tp": 77,
+    "fp": 101,
+    "tn": 56550,
+    "fn": 18
+  }
+}
